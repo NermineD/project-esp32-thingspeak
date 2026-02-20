@@ -1,0 +1,21 @@
+Command: ninja size
+[0/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\projectESP\esp32-dht-thingspeak\build && C:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_SIZE_TOOL=C:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;-m;esp_idf_size -D MAP_FILE=C:/projectESP/esp32-dht-thingspeak/build/esp32-dht-thingspeak.map -D OUTPUT_JSON= -P C:/Espressif/frameworks/esp-idf-v5.5.1/tools/cmake/run_size_tool.cmake"
+                             Memory Type Usage Summary                              
++----------------------------------------------------------------------------------+
+| Memory Type/Section   | Used [bytes] | Used [%] | Remain [bytes] | Total [bytes] |
+|-----------------------+--------------+----------+----------------+---------------|
+| Flash Code            |       656138 |          |                |               |
+|    .text              |       656138 |          |                |               |
+| Flash Data            |       123416 |          |                |               |
+|    .rodata            |       123160 |          |                |               |
+|    .appdesc           |          256 |          |                |               |
+| IRAM                  |        97803 |    74.62 |          33269 |        131072 |
+|    .text              |        96775 |    73.83 |                |               |
+|    .vectors           |         1028 |     0.78 |                |               |
+| DRAM                  |        34260 |    18.96 |         146476 |        180736 |
+|    .bss               |        18104 |    10.02 |                |               |
+|    .data              |        16156 |     8.94 |                |               |
+| RTC SLOW              |           56 |     0.68 |           8136 |          8192 |
+|    .force_slow        |           32 |     0.39 |                |               |
+|    .rtc_slow_reserved |           24 |     0.29 |                |               |
++----------------------------------------------------------------------------------+

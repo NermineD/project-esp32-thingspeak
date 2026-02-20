@@ -1,0 +1,2 @@
+source C:/projectESP/esp32-dht-thingspeak/build/bootloader/gdbinit/symbols
+source C:/projectESP/esp32-dht-thingspeak/build/bootloader/gdbinit/connect
